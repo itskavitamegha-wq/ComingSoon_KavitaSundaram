@@ -56,7 +56,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _BaseColorMap:
         m_Texture: {fileID: 2800000, guid: 2853812691b17b74ca11a73101a18771, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Scale: {x: 0.02, y: 0.02}
         m_Offset: {x: 0, y: 0}
     - _BentNormalMap:
         m_Texture: {fileID: 0}
@@ -112,7 +112,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _MainTex:
         m_Texture: {fileID: 2800000, guid: 2853812691b17b74ca11a73101a18771, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Scale: {x: 0.02, y: 0.02}
         m_Offset: {x: 0, y: 0}
     - _MaskMap:
         m_Texture: {fileID: 2800000, guid: 73ba4145971a3504c8ac1d7a0de06aa3, type: 3}
@@ -240,7 +240,7 @@ Material:
     - _HeightPoMAmplitude: 2
     - _HeightTessAmplitude: 2
     - _HeightTessCenter: 0.5
-    - _InvTilingScale: 1
+    - _InvTilingScale: 50
     - _Ior: 1.5
     - _IridescenceMask: 1
     - _IridescenceThickness: 1
