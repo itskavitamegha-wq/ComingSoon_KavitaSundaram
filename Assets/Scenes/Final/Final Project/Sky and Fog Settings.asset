@@ -418,7 +418,7 @@ MonoBehaviour:
       m_RotationOrder: 4
   scatteringTint:
     m_OverrideState: 1
-    m_Value: {r: 0.6933962, g: 0.5353343, b: 0.3368859, a: 1}
+    m_Value: {r: 0.3372549, g: 0.69411767, b: 0.6395745, a: 1}
   powderEffectIntensity:
     m_OverrideState: 0
     m_Value: 0.25
