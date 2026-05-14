@@ -51,7 +51,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpiralBlurCustomFunctionCustomFunction_1a8f5730f4b2425aa252e141aacca6ba_Tex_6_Texture2D:
-        m_Texture: {fileID: 2800000, guid: e3d24661c1e055f45a7560c033dbb837, type: 3}
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -74,7 +74,7 @@ Material:
     - _AlphaSrcBlend: 1
     - _Background_Saturation: 1
     - _BlendMode: 0
-    - _Blur: 0.06548954
+    - _Blur: 6.6
     - _BlurCycles: 3
     - _BlurSamplesPerCycle: 2
     - _Blur_Cycles: 4
@@ -95,8 +95,8 @@ Material:
     - _HexagonDisolve: 0.98
     - _HexagonTiles: 10
     - _Hexagon_Disolve: 0.97
-    - _Hexagon_Dissolve: 0.91466075
-    - _Hexagon_Tiles: 10
+    - _Hexagon_Dissolve: 0.923
+    - _Hexagon_Tiles: 21.46
     - _MaterialID: 1
     - _MaterialTypeMask: 2
     - _OpaqueCullMode: 2
