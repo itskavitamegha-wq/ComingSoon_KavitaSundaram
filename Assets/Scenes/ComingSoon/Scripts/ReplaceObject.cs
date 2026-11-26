@@ -2,12 +2,16 @@ using UnityEngine;
 
 public class ReplaceObject : MonoBehaviour
 {
-    public GameObject sphere1;
-    public GameObject cube1;
+    public GameObject original;
+    public GameObject replacement;
+
+    public Vector3 spawnOffset;
 
     private void OnTriggerEnter(Collider other)
     {
-        Instantiate(sphere1, transform.position, transform.rotation);
-        Destroy(cube1);
+        Vector3 spawnPosition = transform.position + spawnOffset;
+
+        Instantiate(replacement, spawnPosition, Quaternion.Euler(0f, -90f, 0f));
+        Destroy(original);
     }
 }
