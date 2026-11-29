@@ -22,6 +22,8 @@ public class RoomMusicTrigger : MonoBehaviour
 
     IEnumerator FadeIn()
     {
+        float targetVolume = audioSource.volume;
+
         audioSource.volume = 0;
         audioSource.Play();
 
@@ -30,10 +32,16 @@ public class RoomMusicTrigger : MonoBehaviour
         while (t < fadeDuration)
         {
             t += Time.deltaTime;
-            audioSource.volume = t / fadeDuration;
+
+            audioSource.volume = Mathf.Lerp(
+                0f,
+                targetVolume,
+                t / fadeDuration
+            );
+
             yield return null;
         }
 
-        audioSource.volume = 1;
+        audioSource.volume = targetVolume;
     }
 }

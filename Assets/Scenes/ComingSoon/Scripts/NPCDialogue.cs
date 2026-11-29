@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections;
 
 public class NPCDialogue : MonoBehaviour
 {
@@ -8,7 +9,7 @@ public class NPCDialogue : MonoBehaviour
     public float displayTime = 3f;
 
     [Header("References")]
-    public TextMeshPro textDisplay;
+    public TextMeshProUGUI textDisplay;
 
     private int currentLine = 0;
     private bool playerInRange = false;
@@ -16,7 +17,10 @@ public class NPCDialogue : MonoBehaviour
 
     void Start()
     {
-        textDisplay.text = "";
+        if (textDisplay != null)
+        {
+            textDisplay.text = "";
+        }
     }
 
     void OnTriggerEnter(Collider other)
@@ -39,7 +43,7 @@ public class NPCDialogue : MonoBehaviour
 
     void StartDialogue()
     {
-        if (dialogueCoroutine == null)
+        if (dialogueCoroutine == null && dialogueLines.Length > 0)
         {
             dialogueCoroutine = StartCoroutine(ShowDialogue());
         }
@@ -53,10 +57,13 @@ public class NPCDialogue : MonoBehaviour
             dialogueCoroutine = null;
         }
 
-        textDisplay.text = "";
+        if (textDisplay != null)
+        {
+            textDisplay.text = "";
+        }
     }
 
-    System.Collections.IEnumerator ShowDialogue()
+    IEnumerator ShowDialogue()
     {
         currentLine = 0;
 
@@ -68,5 +75,7 @@ public class NPCDialogue : MonoBehaviour
 
             currentLine = (currentLine + 1) % dialogueLines.Length;
         }
+
+        dialogueCoroutine = null;
     }
 }
