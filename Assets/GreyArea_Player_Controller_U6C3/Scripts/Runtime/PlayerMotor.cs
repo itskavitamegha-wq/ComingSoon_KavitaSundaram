@@ -111,6 +111,12 @@ namespace GreyArea.FPC.U6C3
 
             Move();
             jumpPressed = false; // consume press each frame
+            // Allow escape key to unlock the cursor in builds
+            if (Keyboard.current.escapeKey.wasPressedThisFrame)
+            {
+                Cursor.lockState = CursorLockMode.None;
+                Cursor.visible = true;
+            }    
         }
 
         private void HandleCrouch()

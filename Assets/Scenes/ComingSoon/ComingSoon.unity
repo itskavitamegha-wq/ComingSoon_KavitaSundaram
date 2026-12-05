@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 271fe6f48506a88468840666a2dc17aa, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: 9029227f1aa1dd840aaa53867c6063d6, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 15919478ce22fa648a406ad8f209e6d6, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -726,6 +726,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 341165479}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &27131830 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1030971895, guid: abc00000000007818038014052980379, type: 3}
+  m_PrefabInstance: {fileID: 1709239314}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &28128637
 GameObject:
   m_ObjectHideFlags: 0
@@ -35247,16 +35252,44 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1030971897, guid: abc00000000007818038014052980379, type: 3}
+      propertyPath: m_Size.z
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1030971895, guid: abc00000000007818038014052980379, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1709239316}
   m_SourcePrefab: {fileID: 100100000, guid: abc00000000007818038014052980379, type: 3}
 --- !u!4 &1709239315 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1030971896, guid: abc00000000007818038014052980379, type: 3}
   m_PrefabInstance: {fileID: 1709239314}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1709239316
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 27131830}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &1731676307
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36848,7 +36881,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60.000004
+  field of view: 90
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -38317,7 +38350,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 0
       minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 0.5814453, g: 0.6617879, b: 0.6641509, a: 0.59607846}
+      maxColor: {r: 0.5814453, g: 0.6617879, b: 0.6641509, a: 0.3372549}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
@@ -42859,8 +42892,8 @@ Transform:
   m_GameObject: {fileID: 1890676279}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: -19.92861, y: 105.62, z: -39.190002}
-  m_LocalScale: {x: 24.296938, y: 39.241135, z: 13.657642}
+  m_LocalPosition: {x: 14, y: 105.62, z: -98}
+  m_LocalScale: {x: 33.750874, y: 55.895073, z: 13.657642}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1429488132}
@@ -48084,7 +48117,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 60.000004
+    FieldOfView: 90
     OrthographicSize: 5
     NearClipPlane: 0.3
     FarClipPlane: 1000
@@ -48313,7 +48346,7 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 60.000004
+    FieldOfView: 90
     OrthographicSize: 5
     NearClipPlane: 0.3
     FarClipPlane: 1000
